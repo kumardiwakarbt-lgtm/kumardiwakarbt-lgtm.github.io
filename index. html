@@ -1,106 +1,161 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Diwakar Kumar - Academic Portfolio</title>
+    <title>Diwakar Kumar | Biotechnology & Water Quality Portfolio</title>
     <style>
-        body {
-            font-family: Arial, sans-serif;
-            line-height: 1.6;
-            margin: 0;
-            padding: 0;
-            background-color: #f4f7f6;
-            color: #333;
+        :root {
+            --primary: #1b4332;
+            --secondary: #2d6a4f;
+            --accent: #40916c;
+            --bg: #f8f9fa;
+            --card: #ffffff;
+            --text: #212529;
+            --muted: #555555;
         }
-        header {
-            background-color: #2c3e50;
-            color: #fff;
-            text-align: center;
-            padding: 2.5rem 1rem;
-        }
-        header h1 {
-            margin: 0;
-            font-size: 2.2rem;
-        }
-        header p {
-            margin: 0.5rem 0 0;
-            font-size: 1.1rem;
-            color: #bdc3c7;
-        }
-        .container {
-            max-width: 800px;
-            margin: 2rem auto;
-            padding: 0 1.5rem;
-        }
-        .card {
-            background: #fff;
-            padding: 1.5rem;
-            margin-bottom: 1.5rem;
-            border-radius: 8px;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-        }
-        h2 {
-            color: #2c3e50;
-            border-bottom: 2px solid #3498db;
-            padding-bottom: 0.5rem;
-            margin-top: 0;
-        }
-        ul {
-            padding-left: 1.2rem;
-        }
-        li {
-            margin-bottom: 0.6rem;
-        }
-        footer {
-            text-align: center;
-            padding: 1.5rem;
-            color: #777;
-            font-size: 0.9rem;
-        }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: var(--bg); color: var(--text); line-height: 1.6; }
+        header { background: linear-gradient(135deg, var(--primary), var(--secondary)); color: white; padding: 3rem 1.5rem; text-align: center; }
+        header h1 { font-size: 2.2rem; letter-spacing: 1px; margin-bottom: 0.4rem; }
+        header p.tagline { font-size: 0.95rem; opacity: 0.9; font-weight: 500; margin-bottom: 1rem; }
+        .contact-links a { color: #d8f3dc; text-decoration: none; margin: 0 10px; font-size: 0.9rem; }
+        .contact-links a:hover { text-decoration: underline; }
+        .container { max-width: 900px; margin: 2rem auto; padding: 0 1rem; }
+        section { background: var(--card); border-radius: 8px; padding: 1.8rem; margin-bottom: 1.5rem; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+        h2 { color: var(--primary); border-bottom: 2px solid #d8f3dc; padding-bottom: 0.4rem; margin-bottom: 1rem; font-size: 1.3rem; }
+        ul { margin-left: 1.2rem; }
+        li { margin-bottom: 0.5rem; }
+        .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem; }
+        .skill-box { background: #f1f8f5; padding: 1rem; border-radius: 6px; border-left: 4px solid var(--accent); }
+        .skill-box strong { color: var(--primary); display: block; margin-bottom: 0.3rem; }
+        table { width: 100%; border-collapse: collapse; margin-top: 1rem; }
+        th, td { text-align: left; padding: 0.75rem; border-bottom: 1px solid #e0e0e0; }
+        th { background-color: #f1f8f5; color: var(--primary); }
+        .edu-item { margin-bottom: 1rem; }
+        .edu-header { display: flex; justify-content: space-between; font-weight: bold; color: var(--primary); }
+        .edu-sub { color: var(--muted); font-size: 0.92rem; }
+        footer { text-align: center; padding: 1.5rem; color: var(--muted); font-size: 0.85rem; }
     </style>
 </head>
 <body>
 
-    <header>
-        <h1>Diwakar Kumar</h1>
-        <p>Biotechnology & Food Safety Researcher</p>
-    </header>
-
-    <div class="container">
-        <div class="card">
-            <h2>About Me</h2>
-            <p>Welcome to my portfolio! I am a researcher with a strong academic background in Botany, Biotechnology, and Food Safety, passionate about sustainable bio-energy and scientific innovation.</p>
-        </div>
-
-        <div class="card">
-            <h2>Education</h2>
-            <ul>
-                <li><strong>Master of Science (M.Sc.) in Biotechnology</strong></li>
-                <li><strong>Diploma in Food Quality Assessment and Food Safety</strong></li>
-                <li><strong>Bachelor of Science (B.Sc.) in Botany</strong></li>
-            </ul>
-        </div>
-
-        <div class="card">
-            <h2>Research & Projects</h2>
-            <ul>
-                <li><strong>Microbial Fuel Cells (MFC):</strong> Experimental analysis of bio-electricity generation and voltage optimization.</li>
-                <li><strong>Dissertation Research:</strong> Conducted specialized laboratory research at NIT Rourkela.</li>
-            </ul>
-        </div>
-
-        <div class="card">
-            <h2>Contact</h2>
-            <p>Email: your.email@example.com</p>
-            <p>GitHub: <a href="https://github.com" target="_blank">https://github.com</a></p>
-        </div>
+<header>
+    <h1>DIWAKAR KUMAR</h1>
+    <p class="tagline">BIOTECHNOLOGY | LABORATORY ANALYSIS | WATER QUALITY | QA/QC | FOOD SAFETY</p>
+    <div class="contact-links">
+        <span>Giridih, Jharkhand, India</span> |
+        <a href="tel:+918969879584">+91-8969879584</a> |
+        <a href="mailto:kumar.diwakar.bt@gmail.com">kumar.diwakar.bt@gmail.com</a>
     </div>
+</header>
 
-    <footer>
-        <p>&copy; 2026 Diwakar Kumar. All rights reserved.</p>
-    </footer>
+<div class="container">
+
+    <section>
+        <h2>Professional Summary</h2>
+        <p>M.Sc. Biotechnology graduate (SGPA: 7.88) with a B.Sc. in Botany and six months of dissertation-based laboratory research at NIT Rourkela. Experienced in water-quality measurements, wastewater analysis, laboratory data recording, graph preparation, and treatment-performance evaluation. Holds an Advanced Diploma in Computer Applications (ADCA) and a Diploma in Food Quality Assessment and Food Safety. Seeking entry-level roles in laboratory operations, microbiology, environmental analysis, water testing, and food quality control.</p>
+    </section>
+
+    <section>
+        <h2>Research Experience</h2>
+        <div class="edu-header">
+            <span>Dissertation Research Trainee – NIT Rourkela</span>
+            <span>06 Jan 2026 – 06 Jul 2026</span>
+        </div>
+        <p style="font-style: italic; margin: 0.4rem 0 0.8rem; color: var(--secondary);">Project: Performance and Evaluation of a Pilot-Scale Constructed Wetland–Microbial Fuel Cells Integrated System for Household Laundry Wastewater Treatment</p>
+        <ul>
+            <li>Conducted dissertation research on a pilot-scale constructed wetland–microbial fuel cell (CW-MFC) integrated system for household laundry wastewater treatment.</li>
+            <li>Monitored water-quality parameters including pH, dissolved oxygen (DO), TDS, conductivity, and salinity using a Systronics Water Analyzer 371.</li>
+            <li>Evaluated COD, ammonia, phosphate, and anionic surfactant (SDS) concentrations using Closed Reflux, Phenate/Indophenol Blue, and Acridine Orange methods.</li>
+            <li>Recorded experimental observations, organized datasets, and prepared graphs for treatment-performance evaluation.</li>
+        </ul>
+
+        <h3 style="margin-top: 1.2rem; font-size: 1.05rem; color: var(--primary);">Selected Study Results</h3>
+        <table>
+            <tr>
+                <th>Parameter</th>
+                <th>Reported Result</th>
+            </tr>
+            <tr>
+                <td>Phosphate Removal</td>
+                <td><strong>95%</strong></td>
+            </tr>
+            <tr>
+                <td>SDS Surfactant Removal</td>
+                <td><strong>91%</strong></td>
+            </tr>
+            <tr>
+                <td>Ammonia Removal</td>
+                <td><strong>90%</strong></td>
+            </tr>
+            <tr>
+                <td>Chemical Oxygen Demand (COD) Removal</td>
+                <td><strong>83%</strong></td>
+            </tr>
+            <tr>
+                <td>Peak System Voltage</td>
+                <td><strong>810 mV</strong></td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>Core Technical Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-box">
+                <strong>Water Quality Analysis</strong>
+                pH, Dissolved Oxygen (DO), TDS, conductivity, and salinity.
+            </div>
+            <div class="skill-box">
+                <strong>Wastewater Analysis</strong>
+                COD, ammonia, phosphate, and anionic surfactant (SDS).
+            </div>
+            <div class="skill-box">
+                <strong>Analytical Methods</strong>
+                Closed Reflux (COD), Phenate/Indophenol Blue (Ammonia), Phenate (Phosphate), Acridine Orange (SDS).
+            </div>
+            <div class="skill-box">
+                <strong>Equipment & Software</strong>
+                Systronics Water Analyzer 371, MS Word, MS Excel, MS PowerPoint.
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Education</h2>
+        <div class="edu-item">
+            <div class="edu-header"><span>M.Sc. Biotechnology</span><span>2026</span></div>
+            <div class="edu-sub">Vinoba Bhave University, Jharkhand | SGPA: 7.88</div>
+        </div>
+        <div class="edu-item">
+            <div class="edu-header"><span>B.Sc. Botany</span><span>2023</span></div>
+            <div class="edu-sub">St. Columba's College, Hazaribag (Vinoba Bhave University) | SGPA: 7.04</div>
+        </div>
+        <div class="edu-item">
+            <div class="edu-header"><span>Class XII – Science (PCMB)</span><span>2019</span></div>
+            <div class="edu-sub">St. Columba's College | Percentage: 51%</div>
+        </div>
+        <div class="edu-item">
+            <div class="edu-header"><span>Class X</span><span>2017</span></div>
+            <div class="edu-sub">St. Stephen School, Hazaribag | CGPA: 9.0</div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Diplomas, Workshops & Target Roles</h2>
+        <ul>
+            <li><strong>Diplomas & Training:</strong> Diploma in Food Quality Assessment and Food Safety, Advanced Diploma in Computer Applications (ADCA), Basic Computer Training (STP).</li>
+            <li><strong>Workshops:</strong> NIT Rourkela workshop, PAMI Biotechnology workshop, Food-related MDP/MSME workshop, and online academic workshops.</li>
+            <li><strong>Target Roles:</strong> Laboratory Assistant/Analyst, Junior Microbiology & Biotechnology Assistant, Water Quality & Wastewater Analyst, QC Executive, Food Quality & Safety Assistant.</li>
+        </ul>
+    </section>
+
+</div>
+
+<footer>
+    &copy; 2026 Diwakar Kumar. Supporting certificates and academic records available upon request.
+</footer>
 
 </body>
 </html>
