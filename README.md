@@ -1,6 +1,12 @@
 # Diwakar Kumar
 ### Biotechnology | Laboratory Analysis | Water Quality | Microbiology | Quality Control
 
+
+## Contact
+* **Email:** kumar.diwakar.bt@gmail.com
+* **Mobile:** +91-8969879584
+* **LinkedIn:** [linkedin.com/in/diwakarkumar-89dk84](https://www.linkedin.com/in/diwakarkumar-89dk84)
+
 📍 Giridih, Jharkhand, India  
 📧 kumar.diwakar.bt@gmail.com  
 📞 +91-8969879584
