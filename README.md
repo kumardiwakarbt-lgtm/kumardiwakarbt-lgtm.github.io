@@ -8,7 +8,7 @@
 
 ![Profile Photo](assets/profile-photo.jpg)
 
-Giridih, Jharkhand, India
+Jharkhand, India
 
 📧 kumar.diwakar.bt@gmail.com  
 📞 +91-8969879584
@@ -350,7 +350,7 @@ I am particularly interested in laboratory testing, sample preparation, analytic
 
 **Diwakar Kumar**
 
-Giridih, Jharkhand, India
+Jharkhand, India
 
 📞 Mobile: +91-8969879584
 
