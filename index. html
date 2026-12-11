@@ -1,1 +1,106 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diwakar Kumar - Academic Portfolio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7f6;
+            color: #333;
+        }
+        header {
+            background-color: #2c3e50;
+            color: #fff;
+            text-align: center;
+            padding: 2.5rem 1rem;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.2rem;
+        }
+        header p {
+            margin: 0.5rem 0 0;
+            font-size: 1.1rem;
+            color: #bdc3c7;
+        }
+        .container {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+        .card {
+            background: #fff;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 0.5rem;
+            margin-top: 0;
+        }
+        ul {
+            padding-left: 1.2rem;
+        }
+        li {
+            margin-bottom: 0.6rem;
+        }
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            color: #777;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Diwakar Kumar</h1>
+        <p>Biotechnology & Food Safety Researcher</p>
+    </header>
+
+    <div class="container">
+        <div class="card">
+            <h2>About Me</h2>
+            <p>Welcome to my portfolio! I am a researcher with a strong academic background in Botany, Biotechnology, and Food Safety, passionate about sustainable bio-energy and scientific innovation.</p>
+        </div>
+
+        <div class="card">
+            <h2>Education</h2>
+            <ul>
+                <li><strong>Master of Science (M.Sc.) in Biotechnology</strong></li>
+                <li><strong>Diploma in Food Quality Assessment and Food Safety</strong></li>
+                <li><strong>Bachelor of Science (B.Sc.) in Botany</strong></li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>Research & Projects</h2>
+            <ul>
+                <li><strong>Microbial Fuel Cells (MFC):</strong> Experimental analysis of bio-electricity generation and voltage optimization.</li>
+                <li><strong>Dissertation Research:</strong> Conducted specialized laboratory research at NIT Rourkela.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>Contact</h2>
+            <p>Email: your.email@example.com</p>
+            <p>GitHub: <a href="https://github.com" target="_blank">https://github.com</a></p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Diwakar Kumar. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
