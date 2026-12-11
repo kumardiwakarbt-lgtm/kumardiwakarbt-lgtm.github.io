@@ -70,7 +70,7 @@ To begin my professional career in a laboratory or research organisation where I
 - Year: 2017
 - CGPA: 9.0
 
----
+----
 
 # 03. RESEARCH EXPERIENCE – NIT ROURKELA
 
