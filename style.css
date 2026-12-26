@@ -1213,4 +1213,54 @@ a {
         max-width: 260px;
     }
 }
+  /* PROFILE PHOTO SIZE FIX */
+
+.hero-grid {
+    display: grid !important;
+    grid-template-columns: 1fr 280px !important;
+    gap: 30px;
+    align-items: center;
+}
+
+.hero-visual {
+    width: 280px !important;
+    max-width: 280px !important;
+    min-width: 0 !important;
+}
+
+.visual-frame {
+    width: 100% !important;
+    height: 340px !important;
+    overflow: hidden !important;
+}
+
+.profile-placeholder {
+    width: 100% !important;
+    height: 230px !important;
+    overflow: hidden !important;
+}
+
+.profile-image {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center 25% !important;
+    display: block !important;
+}
+
+@media (max-width: 768px) {
+    .hero-grid {
+        grid-template-columns: 1fr !important;
+    }
+
+    .hero-visual {
+        width: 250px !important;
+        max-width: 250px !important;
+        margin: 20px auto !important;
+    }
+
+    .visual-frame {
+        height: 300px !important;
+    }
+}
 }
